@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+  <rect width="1024" height="500" fill="#174F45"/>
+  <circle cx="930" cy="72" r="210" fill="#20675A"/>
+  <circle cx="65" cy="500" r="190" fill="#20675A"/>
+  <path d="M0 413c180-87 310-64 462 87H0z" fill="#123F37" opacity=".55"/>
+
+  <g transform="translate(575 37) rotate(5 190 190)">
+    <rect x="28" y="38" width="354" height="354" rx="54" fill="#0A2B26" opacity=".28"/>
+    <rect x="12" y="20" width="354" height="354" rx="54" fill="#FFF8E9"/>
+    <path d="M12 74a54 54 0 0 1 54-54h246a54 54 0 0 1 54 54v73H12z" fill="#F27652"/>
+    <rect x="92" y="-5" width="22" height="68" rx="11" fill="#F7C85E"/>
+    <rect x="264" y="-5" width="22" height="68" rx="11" fill="#F7C85E"/>
+    <rect x="60" y="185" width="44" height="44" rx="13" fill="#70B77A"/>
+    <path d="m70 207 10 10 17-21" fill="none" stroke="#FFF8E9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="126" y="199" width="178" height="16" rx="8" fill="#28685A"/>
+    <rect x="60" y="261" width="44" height="44" rx="13" fill="#70B77A"/>
+    <path d="m70 283 10 10 17-21" fill="none" stroke="#FFF8E9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="126" y="275" width="145" height="16" rx="8" fill="#28685A"/>
+    <rect x="63" y="327" width="38" height="38" rx="11" fill="none" stroke="#B8C8BC" stroke-width="5"/>
+    <rect x="126" y="339" width="178" height="16" rx="8" fill="#B8C8BC"/>
+  </g>
+
+  <g fill="#FFF8E9">
+    <text x="86" y="207" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="700">Daymark</text>
+    <rect x="90" y="238" width="86" height="7" rx="3.5" fill="#F7C85E"/>
+    <text x="88" y="294" font-family="Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="1">HABIT TRACKER</text>
+    <text x="88" y="351" font-family="Arial, sans-serif" font-size="23" fill="#D6E8D8">Small routines. Steady progress.</text>
+  </g>
+</svg>
